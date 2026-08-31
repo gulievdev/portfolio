@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Lenis Smooth Scroll ── */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  scroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+/* ── Scrollbar – Light ── */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f4f5;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 6px;
+  border: 2px solid #f4f4f5;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}
+
+/* ── Scrollbar – Dark ── */
+html.dark ::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: #262626;
+  border: 2px solid #0a0a0a;
+}
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #404040;
+}
+
+/* ── 3D Tilt Cards ── */
+.project-tilt-card {
+  transform-style: preserve-3d;
+  perspective: 1000px;
+  will-change: transform;
+}
+.tilt-inner {
+  transform: translateZ(20px);
+}
+
+/* ── Dock Glass Effect ── */
+.dock-glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+}
+html.dark .dock-glass {
+  background: rgba(23, 23, 23, 0.9);
+}
+
+/* ── Shiny Text Animation ── */
+@keyframes shiny-text {
+  0% {
+    background-position: calc(-100% - 150px) 0, 0 0;
+  }
+  100% {
+    background-position: calc(100% + 150px) 0, 0 0;
+  }
+}
+.animate-shiny {
+  background-size: 150px 100%, 100% 100%;
+  background-repeat: no-repeat, no-repeat;
+  animation: shiny-text 2.5s linear infinite;
+}
+
+/* ── Global Smooth Transitions ── */
+html,
+body,
+div,
+span,
+h1,
+h2,
+h3,
+p,
+button,
+a,
+i,
+img {
+  transition: background-color 0.4s ease-in-out, border-color 0.4s ease-in-out,
+    text-shadow 0.4s ease-in-out, color 0.4s ease-in-out,
+    box-shadow 0.4s ease-in-out;
+}
+
+/* ── Spotify Wave Animation ── */
+@keyframes wave {
+  0%,
+  100% {
+    transform: scaleY(0.3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+.spotify-bar {
+  animation: wave 1.2s ease-in-out infinite;
+}
+.spotify-bar:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.spotify-bar:nth-child(3) {
+  animation-delay: 0.3s;
+}

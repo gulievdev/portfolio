@@ -39,7 +39,7 @@ A clean, performant, and fully responsive portfolio website built with Next.js 1
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/portfolio.git
+git clone https://github.com/gulievdev/portfolio.git
 cd portfolio
 ```
 
